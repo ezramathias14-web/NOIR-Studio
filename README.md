@@ -75,9 +75,11 @@ then open <http://localhost:8000>.
 
 ## Technical notes
 
-- This snapshot is a **single self-contained `index.html`** (about 12 MB).
-  The site's twelve original painterly artworks are embedded in the file
-  as base64 data URIs, so the page works fully offline except for fonts.
+- This snapshot is a **single self-contained `index.html`** (about 1.3 MB).
+  The site's twelve original painterly artworks are embedded once in the
+  file as base64 data URIs (in an `IMG` array referenced throughout the
+  page) and recompressed for this copy (max 1600 px on the long edge,
+  WebP quality 75), so the page works fully offline except for fonts.
 - The only external dependency at runtime is Google Fonts (Instrument
   Serif + Manrope); if it is unreachable, the page falls back to system
   serif/sans fonts.
